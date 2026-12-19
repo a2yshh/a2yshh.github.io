@@ -37,7 +37,7 @@ export const jobs = [
 export const projects = [
   [
     "Goal-Conditioned Dynamic Graph Transformer for Robotic Manipulation",
-    "I turned 450 robot demonstrations into scene graphs to predict actions and visualize which objects the model attends to for each goal.",
+    "I turned 450 robot demonstrations into scene graphs to predict actions, analyse Transformer attention and visualize which objects the model attends to for each goal.",
     "PyTorch Geometric · LIBERO · MuJoCo",
     "robot.webp",
     graph,
@@ -59,7 +59,7 @@ export const projects = [
   ],
   [
     "AI Data Analyst",
-    "Upload CSV, Excel or JSON data to explore distributions, ask questions and run forecasts in a Streamlit dashboard.",
+    "Upload CSV, Excel or JSON data to explore distributions, ask questions and run forecasts about your data.",
     "Python · pandas · Streamlit",
     "analysis.svg",
     github + "/ai-data-analyst",
@@ -69,7 +69,7 @@ export const research = [
   [
     "UAV placement for disaster recovery",
     "University of Florence · ongoing",
-    "How often should a drone reposition as ground users move? I compare static coverage predictions with a policy that responds to wireless feedback.",
+    "How often should a drone reposition under the event of a disaster while ground users move?",
     resq,
   ],
   [
@@ -80,7 +80,7 @@ export const research = [
   [
     "Goal conditioning in graph attention",
     "Robotics project · 2026",
-    "I compare baseline and goal-conditioned attention across nine LIBERO tasks to see how the same objects change in relevance when the task changes.",
+    "I built Graph Transformer models for robotic manipulation to predict actions and analyze attention mechanisms upon goal conditioning attention in Transformers.",
     graph,
   ],
 ];
