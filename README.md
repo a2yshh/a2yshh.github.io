@@ -1,4 +1,6 @@
-<strong>check out my website !!</strong>
-<a href="https://a2yshh.github.io/">
-  <img src="public/heart (1).png" width="20">
-</a>
+<h2 align="center">
+  check out my website !!
+  <a href="https://a2yshh.github.io/">
+    <img src="public/heart%20(1).png" width="35">
+  </a>
+</h2>
