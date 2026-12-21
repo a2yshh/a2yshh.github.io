@@ -58,11 +58,11 @@ export const projects = [
     resq,
   ],
   [
-    "AI Data Analyst",
-    "Upload CSV, Excel or JSON data to explore distributions, ask questions and run forecasts about your data.",
-    "Python · pandas · Streamlit",
-    "analysis.svg",
-    github + "/ai-data-analyst",
+    "Mission-Aware Lunar Hazard Detection",
+    "I built a tool that checks lunar landing footprints for craters, terrain limits and missing data, then ranks viable sites by mission priorities.",
+    "Python · NumPy · OpenCV · FastAPI",
+    "lunar.webp",
+    github + "/mission-aware-lunar-hazard-detection",
   ],
 ];
 export const research = [
